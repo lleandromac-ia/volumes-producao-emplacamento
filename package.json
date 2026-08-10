@@ -1,0 +1,11 @@
+{
+  "name": "volumes-producao-emplacamento",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "update": "node update-dados.js"
+  },
+  "dependencies": {
+    "pdf-parse": "^2.4.5"
+  }
+}

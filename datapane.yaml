@@ -10,4 +10,4 @@ parameters:
 requirements:
   - xlrd
   - openpyxl
-repo: https://github.com/thomascenni/anfavea-data-analysis
+repo: https://github.com/lleandromac-ia/volumes-producao-emplacamento

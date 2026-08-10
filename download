@@ -1,0 +1,8 @@
+.vscode
+.env
+.DS_Store
+node_modules/
+fenabrave_pdfs/
+*.pdf
+_patch_*.js
+package-lock.json
